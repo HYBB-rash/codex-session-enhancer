@@ -4,40 +4,48 @@
 
 # Codex session Enhancer
 
-**给 Codex 桌面版加一个会话看板**
+**Codex 桌面版的跨项目会话看板**
 
-**[Mac 下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-macos-arm64.pkg)　 · 　[Windows 下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-windows-x64.exe)　 · 　[Fedora 下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-linux-x86_64.rpm)　 · 　[Ubuntu 下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-linux-x86_64.deb)**
+不用挨个点开会话，就知道哪条在等你批准，哪条有了新回复。
 
-[1.8.96 Alpha 1](https://github.com/HYBB-rash/codex-session-enhancer/releases/tag/v1.8.96-alpha.1) 仅供首次安装，[装过旧版的朋友先别升级](#旧版用户)。
+**[🍎 Mac 下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-macos-arm64.pkg)　　[🪟 Windows 下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-windows-x64.exe)　　[🐧 Fedora 下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-linux-x86_64.rpm)　　[🐧 Ubuntu 下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-linux-x86_64.deb)**
 
-[核对客户端版本](#下载安装) · [Mac 提示“Apple 无法验证”？](#mac-首次安装) · [反馈问题](https://github.com/HYBB-rash/codex-session-enhancer/issues) · [English](#english)
+[1.8.96 Alpha 1](https://github.com/HYBB-rash/codex-session-enhancer/releases/tag/v1.8.96-alpha.1) 仅供首次安装 · [旧版用户请暂缓升级](#旧版用户)
 
-![旅行相册项目的会话看板，三条会话正在运行，两条等你审阅，两张便利贴，还有两条会话在等你批准或回答](assets/board.png)
+[核对客户端版本](#下载安装) · [Mac 提示“Apple 无法验证”？](#mac-首次安装) · [💬 反馈问题](https://github.com/HYBB-rash/codex-session-enhancer/issues) · [English](#english)
 
-<sub>1.8.96 会话看板 · 旅行相册（演示数据）</sub>
+![Codex 会话看板。测试库迁移在等批准，退款修复和列表性能排查已有结果，支付回归测试仍在运行。](assets/board.png)
+
+<sub>4 个项目 · 9 条会话 · 2 条在等你答复 · 2 条有新结果（演示数据）</sub>
 
 </div>
 
-## 为什么做这个
+## 👀 同时开着 9 条会话，先看哪条？
 
-开了五六个 Codex 会话，出去接杯水，回来发现有一个早就停了，就等你点一下「批准」。
+你让 Codex 在测试库跑一次迁移，切到商家后台去看订单列表为什么这么慢。等前端的改动看完了，回来一看，迁移还没开始。那条命令一直在等你批准。
 
-麻烦的是，得挨个点开看，才知道是哪个。
+Enhancer 把这些等你答复的会话放在侧栏最上面。点侧栏边上的 **›** 展开看板，就能一起看几个项目的进度。
 
-有了这个看板，平时瞄一眼侧栏就行。想看全貌，点侧栏边上的 **›**。拿上图来说，照片还在压缩，检查分享链接得等你批准，另外有 3 张照片没拍摄日期，Codex 把它们排到了最后。点哪张卡片，就回到哪条对话。
+🔴 **等你批准的，先处理。** 点「已阻塞」里的「在测试库执行迁移」，回到原会话核对命令，再决定要不要批准。支付回归测试还在跑，可以先不用管。
 
-我还给卡片加了便利贴。比如相册排好了，样张周五才到。把这条会话从「待审阅」拖到「待处理」，写一句「看看跨页的照片有没有被裁掉」。到了周五，打开看板就知道要看什么了。
+🟠 **两份改动，先审哪份？** 「待审阅」里能直接读到回复节选。一个改了列表查询，另一个修了重复退款。发版前，我会先点开退款那条，看看幂等校验加在了哪里。
 
-## 下载安装
+📝 **今天做不完的，留张便利贴。** 退款率算完了，对账单还没到。把会话从「待审阅」拖到「待处理」，贴一句「等财务发来对账单，再核对跨月退款」。拿到对账单，点卡片就能接着做。
+
+> 💡 只想看「商家后台」时，点左上角的「全部会话」切换项目。其他项目还有几条在等你、几条有新结果，看板上也能看到。
+
+<a name="下载安装"></a>
+
+## 📦 下载安装
 
 先装好官方桌面客户端，按下表核对版本号。版本对不上就先别装 Enhancer，等[下次更新](https://github.com/HYBB-rash/codex-session-enhancer/releases)。
 
 | 你的电脑 | 官方客户端版本 | 下载安装包 |
 | --- | --- | --- |
-| Mac，Apple Silicon，macOS 13.5 及以上 | `26.1218.102019` | [Mac · PKG](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-macos-arm64.pkg) |
-| Windows 11 x64，普通用户 | Microsoft Store 的 OpenAI.Codex `26.1218.14179.0` | [Windows · EXE](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-windows-x64.exe) |
-| Fedora x86_64 | `26.1218.51550` 或 `26.1218.102019` | [Fedora · RPM](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-linux-x86_64.rpm) |
-| Ubuntu amd64 | `26.1218.51550` 或 `26.1218.102019` | [Ubuntu · DEB](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-linux-x86_64.deb) |
+| Mac，Apple Silicon，macOS 13.5 及以上 | `26.1218.102019` | [🍎 Mac · PKG](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-macos-arm64.pkg) |
+| Windows 11 x64，普通用户 | Microsoft Store 的 OpenAI.Codex `26.1218.14179.0` | [🪟 Windows · EXE](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-windows-x64.exe) |
+| Fedora x86_64 | `26.1218.51550` 或 `26.1218.102019` | [🐧 Fedora · RPM](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-linux-x86_64.rpm) |
+| Ubuntu amd64 | `26.1218.51550` 或 `26.1218.102019` | [🐧 Ubuntu · DEB](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-linux-x86_64.deb) |
 
 **下载后先[校验安装包](#怎么校验安装包)。** Mac 版没有 Developer ID 签名和 Apple 公证，Windows 版也未签名，系统可能会拦截。遇到恶意软件、文件损坏等警告，请停止安装。
 
@@ -70,14 +78,16 @@
 
 </details>
 
-### 第一次打开
+### 🚀 第一次打开
 
 1. 先登录官方客户端，确认能看到自己的 Codex 会话。保存工作后完全退出客户端，Mac 上按 **⌘Q**。
 2. 打开 **Codex session Enhancer**。看到「在这台电脑上启用会话看板？」时，先读一下授权说明。
 3. 只在可信的个人电脑上启用。**看板会打开本机调试端口，其他本机程序也可能无需认证就能访问窗口。** 接受这个风险再点「同意并启用」（Windows 点「是」）。不想授权可以取消，照常从官方入口打开。
 4. 等官方窗口打开，点左侧栏右缘的 **›**，就能看到看板。点左上角的「全部会话」可以切换项目。
 
-## 怎么校验安装包
+<a name="怎么校验安装包"></a>
+
+## 🔍 怎么校验安装包
 
 下载后先保留原文件名。Mac 用户把 PKG 放到「下载」文件夹，在终端运行下面这一行，看到文件名后面显示 `OK` 才继续。
 
@@ -112,7 +122,9 @@ sha256sum codex-session-enhancer-1.8.96-linux-x86_64.deb
 
 校验失败或结果不同，请停止安装。RPM 有项目签名，DEB 没有单独签名。[校验清单](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/SHA256SUMS) · [清单签名](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/SHA256SUMS.asc) · [项目公钥](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-signing-key.asc)
 
-## 常见问题
+<a name="常见问题"></a>
+
+## 💡 常见问题
 
 <details>
 <summary>能管理远程机器上的会话吗？</summary>
@@ -131,17 +143,19 @@ Windows 这版只支持本机 Codex 会话。Mac 和 Linux 上，先在 Codex �
 
 ### 旧版用户
 
-装过旧版的朋友先保留原来的安装和数据，等迁移说明。0.4.x 的 Codex Session Board 插件已停止匿名更新，旧更新入口也装不了这版。
+如果装过旧版，请保留原来的安装和数据，等迁移说明。0.4.x 的 Codex Session Board 插件已停止匿名更新，旧更新入口也装不了这版。
 
-## 反馈
+<a name="反馈"></a>
 
-[来 Issues 留言](https://github.com/HYBB-rash/codex-session-enhancer/issues)。说说用的系统、官方客户端和 Enhancer 版本，点了哪里，接着发生了什么。这里的留言是公开的，发截图或日志前记得遮掉账号、会话内容、密钥和个人路径。
+## 💬 反馈
+
+[提交 Issue](https://github.com/HYBB-rash/codex-session-enhancer/issues)。请写上系统、官方客户端和 Enhancer 版本，以及你做了什么、遇到了什么问题。这里的留言是公开的，发截图或日志前记得遮掉账号、会话内容、密钥和个人路径。
 
 这是独立开发的第三方工具，与 OpenAI 无隶属关系。应用源码不公开。请下载上面的安装包，GitHub 自动生成的 Source code 压缩包只含公开说明资料。
 
 ## English
 
-Codex session Enhancer adds a session board to the official desktop app. Pick a session that's waiting for approval, read a reply, or drag a finished task to the deferred column and leave yourself a note.
+While you review a frontend change, a database migration in another project might be waiting for approval. Codex session Enhancer puts those requests at the top of the desktop sidebar. Open the board to preview replies across projects, return to the original session, or leave a note on a task you want to pick up later.
 
 [Download 1.8.96 Alpha 1](https://github.com/HYBB-rash/codex-session-enhancer/releases/tag/v1.8.96-alpha.1) · [Check supported versions](#下载安装) · [Report an issue](https://github.com/HYBB-rash/codex-session-enhancer/issues)
 
