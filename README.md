@@ -6,7 +6,7 @@ Codex session Enhancer 是一个独立开发的桌面增强工具。它为官方
 
 [下载与更新记录](https://github.com/HYBB-rash/codex-session-enhancer/releases) · [反馈问题](https://github.com/HYBB-rash/codex-session-enhancer/issues) · [English](#english)
 
-> 目前正在验证首个公开版本，暂无公开安装包。日常工作请继续使用官方客户端。
+> **首次安装测试版**　请在 [Releases](https://github.com/HYBB-rash/codex-session-enhancer/releases) 中选择标有 **Pre-release** 的 Alpha 版本。已有旧版的用户请保留原安装和数据，暂缓升级。日常工作请继续使用官方客户端。
 
 ## 可以怎么用
 
@@ -19,7 +19,7 @@ Codex session Enhancer 是一个独立开发的桌面增强工具。它为官方
 
 请先单独安装与版本说明相符的官方桌面客户端。增强功能从独立入口启动，登录、项目和任务执行仍由官方客户端管理。首次使用前请阅读本机调试授权说明。授权期间，其他本机程序也可能访问窗口。请只在可信设备上使用。
 
-以下是计划提供的安装包。每一版实际支持的系统、官方客户端版本、签名状态、安装和卸载步骤，会列在对应的发布说明里。
+请先核对发布说明中的官方客户端版本，再按下表选择安装包。Alpha 版的 macOS 安装包未签名、未公证，Windows 安装包未签名。系统可能阻止安装或启动。
 
 | 平台 | 安装包 |
 | --- | --- |
@@ -28,7 +28,7 @@ Codex session Enhancer 是一个独立开发的桌面增强工具。它为官方
 | macOS Apple Silicon | PKG |
 | Windows 11 x64 | EXE |
 
-发布后，请在 Releases 中选择对应的安装包并核对校验值。GitHub 自动生成的 Source code 压缩包只包含本仓库中的说明资料。使用安装包无需安装开发工具或自行编译。遇到系统拦截或版本不匹配，请停止安装，保留系统保护。
+在发布页的 **Assets** 中下载安装包，用同页的 `SHA256SUMS` 核对文件。GitHub 自动生成的 Source code 压缩包只包含本仓库中的说明资料。使用安装包无需安装开发工具或自行编译。遇到系统拦截或版本不匹配，请停止安装，保留系统保护。
 
 ## 旧版用户
 
@@ -46,7 +46,9 @@ Codex session Enhancer adds a sidebar and session board to the official desktop 
 
 [Releases](https://github.com/HYBB-rash/codex-session-enhancer/releases) · [Report an issue](https://github.com/HYBB-rash/codex-session-enhancer/issues)
 
-**The first public installers are still being tested.** Keep using the official client for everyday work. Planned formats are RPM for Fedora x86_64, DEB for Ubuntu amd64, PKG for Apple Silicon Macs, and EXE for Windows 11 x64. Check each release for supported client versions, signatures and installation instructions.
+**The Alpha is for first installs only.** Look for the **Pre-release** label in Releases. Keep your existing installation and data if you already use an earlier version. Use the official client for everyday work.
+
+Check the required official client version in the release notes. Under **Assets**, choose RPM for Fedora x86_64, DEB for Ubuntu amd64, PKG for Apple Silicon Macs, or EXE for Windows 11 x64. Verify the download against `SHA256SUMS`. The macOS and Windows Alpha installers are unsigned, and the Mac package is unnotarized. If your system blocks installation or launch, leave its protections in place and stop.
 
 Install the official client separately. The enhanced launcher requests local debugging access. Other processes on your device may be able to access the window during use. Only enable it on a trusted device.
 
