@@ -4,35 +4,51 @@
 
 # Codex session Enhancer
 
-**Codex 桌面版的跨项目会话看板**
+**为 Codex 桌面版重新设计的原生会话侧栏**
 
-不用挨个点开会话，就知道哪条在等你批准，哪条有了新回复。
+哪条命令在等你批准，哪份改动可以审了，看一眼左边就知道。
 
-**[🍎 Mac 下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-macos-arm64.pkg)　　[🪟 Windows 下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-windows-x64.exe)　　[🐧 Fedora 下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-linux-x86_64.rpm)　　[🐧 Ubuntu 下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-linux-x86_64.deb)**
+**[🍎&nbsp;Mac&nbsp;下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-macos-arm64.pkg)　　[🪟&nbsp;Windows&nbsp;下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-windows-x64.exe)　　[🐧&nbsp;Fedora&nbsp;下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-linux-x86_64.rpm)　　[🐧&nbsp;Ubuntu&nbsp;下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.8.96-alpha.1/codex-session-enhancer-1.8.96-linux-x86_64.deb)**
 
 [1.8.96 Alpha 1](https://github.com/HYBB-rash/codex-session-enhancer/releases/tag/v1.8.96-alpha.1) 仅供首次安装 · [旧版用户请暂缓升级](#旧版用户)
 
 [核对客户端版本](#下载安装) · [Mac 提示“Apple 无法验证”？](#mac-首次安装) · [💬 反馈问题](https://github.com/HYBB-rash/codex-session-enhancer/issues) · [English](#english)
 
-![Codex 会话看板。测试库迁移在等批准，退款修复和列表性能排查已有结果，支付回归测试仍在运行。](assets/board.png)
-
-<sub>4 个项目 · 9 条会话 · 2 条在等你答复 · 2 条有新结果（演示数据）</sub>
-
 </div>
 
-## 👀 同时开着 9 条会话，先看哪条？
+<a name="原生侧栏"></a>
 
-你让 Codex 在测试库跑一次迁移，切到商家后台去看订单列表为什么这么慢。等前端的改动看完了，回来一看，迁移还没开始。那条命令一直在等你批准。
+<img src="assets/sidebar.png" width="32%" align="left" alt="Enhancer 原生侧栏。9 条会话按状态分组，修复重复退款已置顶，当前正在看订单列表性能排查。">
 
-Enhancer 把这些等你答复的会话放在侧栏最上面。点侧栏边上的 **›** 展开看板，就能一起看几个项目的进度。
+### 👀 9 条会话，平时只用侧栏就够了
 
-🔴 **等你批准的，先处理。** 点「已阻塞」里的「在测试库执行迁移」，回到原会话核对命令，再决定要不要批准。支付回归测试还在跑，可以先不用管。
+你正在审订单列表的改动。另一个项目里，Codex 要在测试库跑一条迁移命令，正等你批准。
 
-🟠 **两份改动，先审哪份？** 「待审阅」里能直接读到回复节选。一个改了列表查询，另一个修了重复退款。发版前，我会先点开退款那条，看看幂等校验加在了哪里。
+我们把不同项目的会话放进同一个侧栏，按状态分成四组。**左边切换会话，右边照常看代码、回消息。**
 
-📝 **今天做不完的，留张便利贴。** 退款率算完了，对账单还没到。把会话从「待审阅」拖到「待处理」，贴一句「等财务发来对账单，再核对跨月退款」。拿到对账单，点卡片就能接着做。
+🔴 **先看谁在等你。** 「已阻塞」排在最上面。点「在测试库执行迁移」，就回到原会话。核对完命令，再决定要不要批准。
 
-> 💡 只想看「商家后台」时，点左上角的「全部会话」切换项目。其他项目还有几条在等你、几条有新结果，看板上也能看到。
+📌 **把发版前必看的改动钉住。** 在「待审阅」里把「修复重复退款」置顶。就算又有几个任务跑完了，这条修复也还在组首。
+
+🕓 **没空看，先放一放。** 把已经出结果的「核对本周退款率」拖到「待处理」。支付回归测试还在跑，留在底下的「进行中」。
+
+切回订单列表，接着审刚才的改动。只想看「商家后台」时，点侧栏顶部的「全部会话」选项目，也可以选「跟随当前会话」。
+
+<sub>侧栏与下方看板使用同一组演示数据，来自 4 个项目的 9 条会话。</sub>
+
+<br clear="all">
+
+<a name="展开看板"></a>
+
+## 🗂️ 想把几份结果放在一起看，再展开看板
+
+点侧栏右边的 **›**，同一批会话会在看板里展开。按 **Esc** 就能收回，回到刚才的对话。
+
+![Codex 会话看板。测试库迁移在等批准，退款修复和列表性能排查已有结果，支付回归测试仍在运行。](assets/board.png)
+
+🟠 **两份改动，先审哪份？** 「待审阅」里能直接读到回复节选。一边把订单列表的加载时间从 2.4 秒降到了 380 毫秒，另一边修了重复退款。发版前，我会先点开退款那条，看看幂等校验加在了哪里。
+
+📝 **记下为什么要等。** 在刚才移到「待处理」的退款率会话上，贴一句「等财务发来对账单，再核对跨月退款」。下次在侧栏把鼠标移到这条会话的 ⓘ 上，也能看到这句话。
 
 <a name="下载安装"></a>
 
@@ -82,8 +98,8 @@ Enhancer 把这些等你答复的会话放在侧栏最上面。点侧栏边上�
 
 1. 先登录官方客户端，确认能看到自己的 Codex 会话。保存工作后完全退出客户端，Mac 上按 **⌘Q**。
 2. 打开 **Codex session Enhancer**。看到「在这台电脑上启用会话看板？」时，先读一下授权说明。
-3. 只在可信的个人电脑上启用。**看板会打开本机调试端口，其他本机程序也可能无需认证就能访问窗口。** 接受这个风险再点「同意并启用」（Windows 点「是」）。不想授权可以取消，照常从官方入口打开。
-4. 等官方窗口打开，点左侧栏右缘的 **›**，就能看到看板。点左上角的「全部会话」可以切换项目。
+3. 只在可信的个人电脑上启用。**启用 Enhancer 会打开本机调试端口，其他本机程序也可能无需认证就能访问窗口。** 接受这个风险再点「同意并启用」（Windows 点「是」）。不想授权可以取消，照常从官方入口打开。
+4. 窗口打开后，直接在左侧栏点会话标题，右边就能继续聊。想看回复节选或写便利贴时，再点侧栏右边的 **›**。
 
 <a name="怎么校验安装包"></a>
 
@@ -155,7 +171,9 @@ Windows 这版只支持本机 Codex 会话。Mac 和 Linux 上，先在 Codex �
 
 ## English
 
-While you review a frontend change, a database migration in another project might be waiting for approval. Codex session Enhancer puts those requests at the top of the desktop sidebar. Open the board to preview replies across projects, return to the original session, or leave a note on a task you want to pick up later.
+We redesigned the session sidebar inside Codex Desktop. While you review a frontend change, a database migration in another project can show up at the top, waiting for approval. Click its title to check the command in the original conversation. Pin the refund fix you need to review before shipping, or drag a finished report aside for later. **You can do all of this in the [sidebar](#原生侧栏).**
+
+The [full board](#展开看板) is optional. Open it to compare replies across projects or leave a note on a session. Press **Esc** to return to your conversation.
 
 [Download 1.8.96 Alpha 1](https://github.com/HYBB-rash/codex-session-enhancer/releases/tag/v1.8.96-alpha.1) · [Check supported versions](#下载安装) · [Report an issue](https://github.com/HYBB-rash/codex-session-enhancer/issues)
 
@@ -168,7 +186,7 @@ Install the official app separately and check its version against the table abov
 
 Sign in to the official app, save your work and quit it completely. Open **Codex session Enhancer** from the Start menu on Windows 11 x64, the applications menu on Fedora x86_64 or Ubuntu amd64, or `~/Applications` on Mac.
 
-The board uses a local debugging port. Other programs on your computer may be able to access the window without authentication. Only allow access on a personal computer you trust. Quit the official app completely to close the port. Click **›** on the right edge of the sidebar to open the board.
+Enabling Enhancer opens a local debugging port, even if you never open the board. Other programs on your computer may be able to access the window without authentication. Only allow access on a personal computer you trust. Quit the official app completely to close the port. To open the optional board, click **›** on the right edge of the sidebar.
 
 Windows supports local Codex sessions only. On Mac and Linux, remote management is off by default. To enable it for a connected device, open **Connections and sync**.
 
