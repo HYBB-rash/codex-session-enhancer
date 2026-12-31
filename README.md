@@ -14,7 +14,13 @@
 
 [核对客户端版本](#下载安装) · [Mac 提示“Apple 无法验证”？](#mac-首次安装) · [💬 反馈问题](https://github.com/HYBB-rash/codex-session-enhancer/issues) · [English](#english)
 
+<a name="demo"></a>
+
+🎬 **36 秒演示**　·　🔊 点播放器的小喇叭打开音乐
+
 </div>
+
+https://github.com/user-attachments/assets/5af03f57-9cd7-40e8-abb7-3e65e77e3b80
 
 <a name="原生侧栏"></a>
 
@@ -175,7 +181,7 @@ We redesigned the session sidebar inside Codex Desktop. While you review a front
 
 The [full board](#展开看板) is optional. Open it to compare replies across projects or leave a note on a session. Press **Esc** to return to your conversation.
 
-[Download 1.8.96 Alpha 1](https://github.com/HYBB-rash/codex-session-enhancer/releases/tag/v1.8.96-alpha.1) · [Check supported versions](#下载安装) · [Report an issue](https://github.com/HYBB-rash/codex-session-enhancer/issues)
+[Watch the 36-second demo](#demo) · [Download 1.8.96 Alpha 1](https://github.com/HYBB-rash/codex-session-enhancer/releases/tag/v1.8.96-alpha.1) · [Check supported versions](#下载安装) · [Report an issue](https://github.com/HYBB-rash/codex-session-enhancer/issues)
 
 **First installs only.** If you use an older version, including the 0.4.x plugin, keep your installation and data until migration instructions are available. The old updater cannot install this release.
 
