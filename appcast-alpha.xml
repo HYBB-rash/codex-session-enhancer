@@ -4,13 +4,13 @@
 <title>Codex session Enhancer</title>
 <sparkle:bundleIdentifier>io.github.hybb-rash.codex-session-enhancer</sparkle:bundleIdentifier>
 <item>
-<title>1.9.34</title>
-<sparkle:version>1.9.34</sparkle:version>
+<title>1.9.35</title>
+<sparkle:version>1.9.35</sparkle:version>
 <sparkle:minimumSystemVersion>13.5</sparkle:minimumSystemVersion>
-<enclosure url="https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/codex-session-enhancer-1.9.34-macos-arm64.zip" length="41773327" type="application/octet-stream" sparkle:edSignature="nYXkO3z6CBLuauqoJJ1xa5mPfQqm2nlhvAHo6O9Lsf0SltSvVIcznthk8HeM7fcqAnxq4mc/NWYoS5doNox2Cw==" />
+<enclosure url="https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/codex-session-enhancer-1.9.35-macos-arm64.zip" length="41773321" type="application/octet-stream" sparkle:edSignature="uEoMdnsjNBRl5EKebNxx4IF+m+RMKxf4KmrX14cR4SLiDkOkCALG65ghTLBzMx1jyFdwaSP0YEMYI1D+S+tvAg==" />
 </item>
 </channel>
 </rss><!-- sparkle-signatures:
-edSignature: SpFU5pxtPov/DXzdPeurbLUqC2NghEssMxVaDs6jrtt40W7pKNFs4HPWVDaDSJ6e/uVS8QZhVZ6psqBUjcs7Dw==
+edSignature: zXAeHBewxbq7veVb1XFAG8JHdG66vMHw6Ubox1rRiCixsGacf9zkM8ZIEHdViX8ZLOgbMjyXiObGb/5R5FblDg==
 length: 746
 -->

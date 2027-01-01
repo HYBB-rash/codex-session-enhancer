@@ -8,9 +8,9 @@
 
 哪条命令在等你批准，哪份改动可以审了，看一眼左边就知道。
 
-**[🍎&nbsp;Mac&nbsp;下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/codex-session-enhancer-1.9.34-macos-arm64.pkg)　　[🪟&nbsp;Windows&nbsp;下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/codex-session-enhancer-1.9.34-windows-x64.exe)　　[🐧&nbsp;Fedora&nbsp;下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/codex-session-enhancer-1.9.34-linux-x86_64.rpm)　　[🐧&nbsp;Ubuntu&nbsp;下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/codex-session-enhancer-1.9.34-linux-x86_64.deb)**
+**[🍎&nbsp;Mac&nbsp;下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/codex-session-enhancer-1.9.35-macos-arm64.pkg)　　[🪟&nbsp;Windows&nbsp;下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/codex-session-enhancer-1.9.35-windows-x64.exe)　　[🐧&nbsp;Fedora&nbsp;下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/codex-session-enhancer-1.9.35-linux-x86_64.rpm)　　[🐧&nbsp;Ubuntu&nbsp;下载](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/codex-session-enhancer-1.9.35-linux-x86_64.deb)**
 
-[1.9.34 Alpha 1](https://github.com/HYBB-rash/codex-session-enhancer/releases/tag/v1.9.34-alpha.1) · [Windows 和 Linux 更新](#windows-和-linux-怎么更新)
+[1.9.35 Alpha 1](https://github.com/HYBB-rash/codex-session-enhancer/releases/tag/v1.9.35-alpha.1) · [Windows 和 Linux 更新](#windows-和-linux-怎么更新)
 
 [Mac 怎么更新](#mac-怎么更新) · [旧版迁移](#旧版用户) · [核对客户端版本](#下载安装)
 
@@ -66,14 +66,14 @@ https://github.com/user-attachments/assets/5af03f57-9cd7-40e8-abb7-3e65e77e3b80
 
 | 你的电脑 | 官方客户端版本 | 下载安装包 |
 | --- | --- | --- |
-| Mac，Apple Silicon，macOS 13.5 及以上 | `26.1218.102019` | [🍎 Mac · PKG](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/codex-session-enhancer-1.9.34-macos-arm64.pkg) |
-| Windows 11 x64，普通用户 | Microsoft Store 的 OpenAI.Codex `26.1218.14179.0` | [🪟 Windows · EXE](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/codex-session-enhancer-1.9.34-windows-x64.exe) |
-| Fedora x86_64 | `26.1218.51550` 或 `26.1218.102019` | [🐧 Fedora · RPM](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/codex-session-enhancer-1.9.34-linux-x86_64.rpm) |
-| Ubuntu amd64 | `26.1218.51550` 或 `26.1218.102019` | [🐧 Ubuntu · DEB](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/codex-session-enhancer-1.9.34-linux-x86_64.deb) |
+| Mac，Apple Silicon，macOS 13.5 及以上 | `26.1218.102019` | [🍎 Mac · PKG](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/codex-session-enhancer-1.9.35-macos-arm64.pkg) |
+| Windows 11 x64，普通用户 | Microsoft Store 的 OpenAI.Codex `26.1218.14179.0` | [🪟 Windows · EXE](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/codex-session-enhancer-1.9.35-windows-x64.exe) |
+| Fedora x86_64 | `26.1218.51550` 或 `26.1218.102019` | [🐧 Fedora · RPM](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/codex-session-enhancer-1.9.35-linux-x86_64.rpm) |
+| Ubuntu amd64 | `26.1218.51550` 或 `26.1218.102019` | [🐧 Ubuntu · DEB](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/codex-session-enhancer-1.9.35-linux-x86_64.deb) |
 
 **下载后先[校验安装包](#怎么校验安装包)。** Mac 版没有 Developer ID 签名和 Apple 公证，Windows 版也未签名，系统可能会拦截。遇到恶意软件、文件损坏等警告，请停止安装。
 
-**Alpha 试用版。** Windows、Fedora 和 Ubuntu 现在支持插件自动更新。这三个系统上已装过公开 Alpha 的用户，需要手动安装一次本版。以后兼容更新就绪后，只需完全退出 Codex，再从增强版入口启动。 Mac 1.9.11 起支持应用内更新，1.8.96 需手动迁移。请保留官方入口。
+**Alpha 试用版。** Windows、Fedora 和 Ubuntu 已装 1.9.34 的用户可以直接试用插件内升级。等更新就绪，完全退出 Codex，再从增强版入口启动。更早的公开 Alpha 需手动安装一次本版。 Mac 1.9.11 起支持应用内更新，1.8.96 需手动迁移。请保留官方入口。
 
 ### Mac 首次安装
 
@@ -89,24 +89,24 @@ https://github.com/user-attachments/assets/5af03f57-9cd7-40e8-abb7-3e65e77e3b80
 如果只是 Apple 无法验证开发者或无法检查恶意软件，先按[校验步骤](#怎么校验安装包)核对文件。校验通过只说明文件与发布时一致。确定信任来源、愿意承担风险后，才考虑单独允许这一个安装包。
 
 1. 打开 **系统设置 → 隐私与安全性**，往下找到「安全性」。
-2. 核对文件名是 `codex-session-enhancer-1.9.34-macos-arm64.pkg`，点旁边的 **仍要打开**，在下一次提示中确认文件名，再点 **打开**。
+2. 核对文件名是 `codex-session-enhancer-1.9.35-macos-arm64.pkg`，点旁边的 **仍要打开**，在下一次提示中确认文件名，再点 **打开**。
 3. 按钮通常只在尝试打开后的一小时内出现。超时后可以再双击一次校验过的 PKG，回到设置里查看。仍找不到就先停下，保留系统安全设置。单位管理的 Mac 请联系管理员。
 
-[Apple 官方图解](https://support.apple.com/zh-cn/102445) · [关于一小时的限制](https://support.apple.com/zh-cn/guide/mac-help/mh40617/mac) · [反馈 Mac 安装问题](https://github.com/HYBB-rash/codex-session-enhancer/issues/new?title=%5BmacOS%5D+1.9.34+Alpha+1+%E9%A6%96%E6%AC%A1%E5%AE%89%E8%A3%85%E9%81%87%E5%88%B0%E9%97%AE%E9%A2%98&body=macOS+%E7%89%88%E6%9C%AC%E5%92%8C%E8%8A%AF%E7%89%87%E5%9E%8B%E5%8F%B7%0A%0A%E5%AE%98%E6%96%B9%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%89%88%E6%9C%AC%0A%0A%E9%81%87%E5%88%B0%E9%97%AE%E9%A2%98%E7%9A%84%E6%AD%A5%E9%AA%A4%EF%BC%88%E4%B8%8B%E8%BD%BD%E3%80%81%E6%A0%A1%E9%AA%8C%E3%80%81%E6%89%93%E5%BC%80+PKG%E3%80%81%E5%AE%89%E8%A3%85%E6%88%96%E9%A6%96%E6%AC%A1%E5%90%AF%E5%8A%A8%EF%BC%89%0A%0A%E6%8F%90%E7%A4%BA%E5%8E%9F%E6%96%87%EF%BC%88%E8%AF%B7%E5%88%A0%E5%8E%BB%E5%A7%93%E5%90%8D%E3%80%81%E8%B7%AF%E5%BE%84%E3%80%81%E8%B4%A6%E5%8F%B7%E5%92%8C%E4%BC%9A%E8%AF%9D%E5%86%85%E5%AE%B9%EF%BC%89%0A)
+[Apple 官方图解](https://support.apple.com/zh-cn/102445) · [关于一小时的限制](https://support.apple.com/zh-cn/guide/mac-help/mh40617/mac) · [反馈 Mac 安装问题](https://github.com/HYBB-rash/codex-session-enhancer/issues/new?title=%5BmacOS%5D+1.9.35+Alpha+1+%E9%A6%96%E6%AC%A1%E5%AE%89%E8%A3%85%E9%81%87%E5%88%B0%E9%97%AE%E9%A2%98&body=macOS+%E7%89%88%E6%9C%AC%E5%92%8C%E8%8A%AF%E7%89%87%E5%9E%8B%E5%8F%B7%0A%0A%E5%AE%98%E6%96%B9%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%89%88%E6%9C%AC%0A%0A%E9%81%87%E5%88%B0%E9%97%AE%E9%A2%98%E7%9A%84%E6%AD%A5%E9%AA%A4%EF%BC%88%E4%B8%8B%E8%BD%BD%E3%80%81%E6%A0%A1%E9%AA%8C%E3%80%81%E6%89%93%E5%BC%80+PKG%E3%80%81%E5%AE%89%E8%A3%85%E6%88%96%E9%A6%96%E6%AC%A1%E5%90%AF%E5%8A%A8%EF%BC%89%0A%0A%E6%8F%90%E7%A4%BA%E5%8E%9F%E6%96%87%EF%BC%88%E8%AF%B7%E5%88%A0%E5%8E%BB%E5%A7%93%E5%90%8D%E3%80%81%E8%B7%AF%E5%BE%84%E3%80%81%E8%B4%A6%E5%8F%B7%E5%92%8C%E4%BC%9A%E8%AF%9D%E5%86%85%E5%AE%B9%EF%BC%89%0A)
 
 </details>
 
 ### Windows 和 Linux 首装或手动升级
 
-旧版公开 Alpha 如果没有更新功能，需要手动安装一次新版。保存工作并完全退出 Codex，备份重要数据，按上表下载同一系统的安装包，校验通过后再继续。用原来的账户和安装方式，保留插件数据，无需手动复制文件。
+早于 1.9.34 的公开 Alpha 没有更新功能，需要手动安装一次新版。保存工作并完全退出 Codex，备份重要数据，按上表下载同一系统的安装包，校验通过后再继续。用原来的账户和安装方式，保留插件数据，无需手动复制文件。
 
 - **Windows 11** 用原来的普通用户双击 EXE，无需管理员权限。安装器会核对已有文件和快捷方式。安装完成后，从开始菜单打开 **Codex session Enhancer**。
 - **Fedora / Ubuntu** 用系统软件安装器打开 RPM 或 DEB，选择安装或升级。也可以在下载目录执行下表中对应的一条命令。装好后，从应用菜单打开 **Codex session Enhancer**。
 
 | 系统 | 在安装包所在目录运行 |
 | --- | --- |
-| Fedora | `sudo dnf install ./codex-session-enhancer-1.9.34-linux-x86_64.rpm` |
-| Ubuntu | `sudo apt install ./codex-session-enhancer-1.9.34-linux-x86_64.deb` |
+| Fedora | `sudo dnf install ./codex-session-enhancer-1.9.35-linux-x86_64.rpm` |
+| Ubuntu | `sudo apt install ./codex-session-enhancer-1.9.35-linux-x86_64.deb` |
 
 遇到签名异常、文件冲突或安装器拒绝覆盖时，请停下并保留原安装。内部试装版、0.4.x 插件请先保留原版和数据，暂缓迁移。
 
@@ -124,35 +124,35 @@ https://github.com/user-attachments/assets/5af03f57-9cd7-40e8-abb7-3e65e77e3b80
 下载后先保留原文件名。Mac 用户把 PKG 放到「下载」文件夹，在终端运行下面这一行，看到文件名后面显示 `OK` 才继续。
 
 ```sh
-cd ~/Downloads && echo '10c0a95023859a5dc3ad56370538bc85c0643341a091139fcb9e0ffb487814f0  codex-session-enhancer-1.9.34-macos-arm64.pkg' | shasum -a 256 -c
+cd ~/Downloads && echo '3e5a06456178d61cc868623c95226ef7d628baba69c15ba3798106f77ba86214  codex-session-enhancer-1.9.35-macos-arm64.pkg' | shasum -a 256 -c
 ```
 
 <details>
 <summary>Windows、Fedora 和 Ubuntu 的校验方法</summary>
 
-在下载目录打开终端，运行对应的命令。把结果和 [SHA256SUMS](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/SHA256SUMS) 里同名文件的整串数字和字母对一遍，大小写不影响结果。
+在下载目录打开终端，运行对应的命令。把结果和 [SHA256SUMS](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/SHA256SUMS) 里同名文件的整串数字和字母对一遍，大小写不影响结果。
 
 Windows PowerShell
 
 ```powershell
-Get-FileHash .\codex-session-enhancer-1.9.34-windows-x64.exe -Algorithm SHA256 | Format-List
+Get-FileHash .\codex-session-enhancer-1.9.35-windows-x64.exe -Algorithm SHA256 | Format-List
 ```
 
 Fedora
 
 ```sh
-sha256sum codex-session-enhancer-1.9.34-linux-x86_64.rpm
+sha256sum codex-session-enhancer-1.9.35-linux-x86_64.rpm
 ```
 
 Ubuntu
 
 ```sh
-sha256sum codex-session-enhancer-1.9.34-linux-x86_64.deb
+sha256sum codex-session-enhancer-1.9.35-linux-x86_64.deb
 ```
 
 </details>
 
-校验失败或结果不同，请停止安装。RPM 有项目签名，DEB 没有单独签名。[校验清单](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/SHA256SUMS) · [清单签名](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/SHA256SUMS.asc) · [项目公钥](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/codex-session-enhancer-signing-key.asc)
+校验失败或结果不同，请停止安装。RPM 有项目签名，DEB 没有单独签名。[校验清单](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/SHA256SUMS) · [清单签名](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/SHA256SUMS.asc) · [项目公钥](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/codex-session-enhancer-signing-key.asc)
 
 <a name="常见问题"></a>
 
@@ -180,7 +180,7 @@ Windows 这版只支持本机 Codex 会话。Mac 和 Linux 上，先在 Codex �
 
 系统软件列表可能仍显示安装包的版本，请以上述入口显示的插件版本为准。发布页出现新版本后，更新通道可能稍后才提供。遇到网络问题可稍后重试。若提示需要完整安装包，按上面的手动升级步骤操作。
 
-Release 里的 `update-alpha.json` 和 `codex-session-enhancer-1.9.34-shared.gz` 供更新器使用，无需手动下载或打开。
+Release 里的 `update-alpha.json` 和 `codex-session-enhancer-1.9.35-shared.gz` 供更新器使用，无需手动下载或打开。
 
 ### Mac 怎么更新
 
@@ -208,7 +208,7 @@ Release 里的 `update-alpha.json` 和 `codex-session-enhancer-1.9.34-shared.gz`
 2. 在访达按 **⇧⌘G**，输入 `~/Applications`，只把旧的 **Codex session Enhancer.app** 移到备份目录。保留官方客户端和插件设置。
 3. 回到 [Mac 首次安装](#mac-首次安装)，校验并安装本页的 PKG。需要恢复旧应用时先完全退出 Codex，移走新版，将备份的应用按原名放回原处。恢复应用不会撤销数据变动。
 
-**Windows 和 Linux**　旧版公开 Alpha 请按[首装或手动升级](#windows-和-linux-首装或手动升级)操作。0.4.x 插件和内部试装版请保留原安装和数据，暂缓迁移。
+**Windows 和 Linux**　1.9.34 可在插件内更新。更早的公开 Alpha 请按[首装或手动升级](#windows-和-linux-首装或手动升级)操作。0.4.x 插件和内部试装版请保留原安装和数据，暂缓迁移。
 
 ### 这版测到了哪一步
 
@@ -230,14 +230,14 @@ We redesigned the session sidebar inside Codex Desktop. While you review a front
 
 The [full board](#展开看板) is optional. Open it to compare replies across projects or leave a note on a session. Press **Esc** to return to your conversation.
 
-[Watch the 36-second demo](#demo) · [Download 1.9.34 Alpha 1](https://github.com/HYBB-rash/codex-session-enhancer/releases/tag/v1.9.34-alpha.1) · [Check supported versions](#下载安装) · [Report an issue](https://github.com/HYBB-rash/codex-session-enhancer/issues)
+[Watch the 36-second demo](#demo) · [Download 1.9.35 Alpha 1](https://github.com/HYBB-rash/codex-session-enhancer/releases/tag/v1.9.35-alpha.1) · [Check supported versions](#下载安装) · [Report an issue](https://github.com/HYBB-rash/codex-session-enhancer/issues)
 
-**Alpha trial.** Windows, Fedora and Ubuntu now support automatic plugin updates. If you have an earlier public Alpha on one of these systems, install this package once. For future compatible updates, fully quit Codex and reopen it through Enhancer when the update is ready. Mac users on 1.9.11 or later can update in the app. Version 1.8.96 needs one manual installation.
+**Alpha trial.** On Windows, Fedora or Ubuntu with 1.9.34 installed, wait for the update to be ready, then fully quit Codex and reopen it through Enhancer. Earlier public Alphas need one manual installation of this release. Mac users on 1.9.11 or later can update in the app. Version 1.8.96 needs one manual installation.
 
 <details>
 <summary>Installation, local access and platform limits</summary>
 
-Install the official app separately and check its version against the table above. Verify your installer against [SHA256SUMS](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/SHA256SUMS). The Windows and Mac installers are unsigned. The Mac package is also unnotarized. Stop if the version or checksum differs, or if you see an unexpected security warning.
+Install the official app separately and check its version against the table above. Verify your installer against [SHA256SUMS](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/SHA256SUMS). The Windows and Mac installers are unsigned. The Mac package is also unnotarized. Stop if the version or checksum differs, or if you see an unexpected security warning.
 
 Sign in to the official app, save your work and quit it completely. Open **Codex session Enhancer** from the Start menu on Windows 11 x64, the applications menu on Fedora x86_64 or Ubuntu amd64, or `~/Applications` on Mac.
 
@@ -269,10 +269,10 @@ For the active plugin version, open **Manage Codex session Enhancer updates** in
 
 **Upgrading from 1.8.96?** Quit Codex with **⌘Q**, back up the app and your data, then move only the old **Codex session Enhancer.app** out of `~/Applications` to your backup folder. Keep the official client and your settings.
 
-Save the [Mac package](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.34-alpha.1/codex-session-enhancer-1.9.34-macos-arm64.pkg) to Downloads with its original name. Run this check in Terminal.
+Save the [Mac package](https://github.com/HYBB-rash/codex-session-enhancer/releases/download/v1.9.35-alpha.1/codex-session-enhancer-1.9.35-macos-arm64.pkg) to Downloads with its original name. Run this check in Terminal.
 
 ```sh
-cd ~/Downloads && echo '10c0a95023859a5dc3ad56370538bc85c0643341a091139fcb9e0ffb487814f0  codex-session-enhancer-1.9.34-macos-arm64.pkg' | shasum -a 256 -c
+cd ~/Downloads && echo '3e5a06456178d61cc868623c95226ef7d628baba69c15ba3798106f77ba86214  codex-session-enhancer-1.9.35-macos-arm64.pkg' | shasum -a 256 -c
 ```
 
 Continue only if you see `OK` and trust the source. A match confirms file integrity only. Stop if macOS reports malware, damage or a risk of harm to your Mac.
